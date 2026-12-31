@@ -2,7 +2,7 @@
 
 바탕화면에 붙이는 한국어 메모입니다. Windows 10, 11에서 쓸 수 있습니다.
 
-**[최신 설치 파일 받기](https://github.com/lord704/magnetnote2-release/releases/latest)** (`MagnetNote_…_x64-setup.exe`)
+**[최신 설치 파일 받기](https://github.com/sjh714252-prog/magnetnote2-release/releases/latest)** (`MagnetNote_…_x64-setup.exe`)
 
 - `Ctrl+Alt+N`을 누르면 어느 프로그램을 쓰고 있든 새 메모가 뜹니다.
 - 메모끼리 가까이 대면 붙고, 끌면 한 장만 떨어집니다.
