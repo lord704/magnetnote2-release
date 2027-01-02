@@ -1,17 +1,28 @@
 # MagnetNote
 
-바탕화면에 붙이는 한국어 메모입니다. Windows 10, 11에서 쓸 수 있습니다.
+바탕화면에 붙이는 한국어 메모입니다. Windows 10, 11과 macOS 14 이상에서 쓸 수 있습니다.
 
-**[최신 설치 파일 받기](https://github.com/sjh714252-prog/magnetnote2-release/releases/latest)** (`MagnetNote_…_x64-setup.exe`)
+- **Windows** [설치 파일 받기](https://github.com/sjh714252-prog/magnetnote2-release/releases/latest) (`MagnetNote_…_x64-setup.exe`)
+- **맥** [디스크 이미지 받기](https://github.com/sjh714252-prog/magnetnote2-release/releases/download/v0.14.0/MagnetNote_0.14.0_mac.dmg) (애플 실리콘과 인텔)
 
-- `Ctrl+Alt+N`을 누르면 어느 프로그램을 쓰고 있든 새 메모가 뜹니다.
+할 수 있는 일은 이렇습니다.
+
+- `Ctrl+Alt+N`(맥은 `⌃⌥N`)을 누르면 어느 프로그램을 쓰고 있든 새 메모가 뜹니다.
 - 메모끼리 가까이 대면 붙고, 끌면 한 장만 떨어집니다.
 - 내용을 보고 업무, 할 일, 회의, 아이디어, 개인, 보관으로 분류합니다.
 - 바탕화면 달력의 날짜에 메모를 놓으면 그날 울립니다.
 - 메모는 이 컴퓨터에 저장됩니다. 원하면 설정에서 구글 드라이브나 OneDrive를 연결해 집과 회사의 메모를 맞출 수 있습니다. ([개인정보처리방침](PRIVACY.md))
 
-## 설치할 때
+## Windows에 설치할 때
 
 서명 인증서가 없는 프로그램이라 Windows가 "PC를 보호했습니다"라고 알릴 수 있습니다. **추가 정보 → 실행**을 누르면 설치됩니다.
 
 한 번 설치하면 그 뒤로는 앱이 새 버전을 알아서 확인합니다. 설정의 **버전**에서 직접 확인할 수도 있습니다.
+
+## 맥에서 처음 열 때
+
+1. 받은 파일을 열고 MagnetNote를 옆의 Applications 폴더로 끌어 놓습니다.
+2. 응용 프로그램 폴더에서 MagnetNote를 엽니다. 확인할 수 없어 열지 않았다는 창이 나오면 **완료**를 누릅니다.
+3. **시스템 설정 → 개인정보 보호 및 보안**을 아래로 내려 MagnetNote 옆의 **그래도 열기**를 누르고 맥의 암호를 넣습니다.
+
+Apple에 등록하지 않은 앱이라 처음 한 번만 이렇게 엽니다. 앱은 Dock에 나오지 않고, 화면 맨 위 메뉴 막대의 메모 그림으로 씁니다.
